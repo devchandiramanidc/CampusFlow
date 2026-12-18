@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- You may freely edit this file. See commented blocks below for -->
+<!-- some examples of how to customize the build. -->
+<!-- (If you delete it and reopen the project it will be recreated.) -->
+<!-- By default, only the Clean and Build commands use this build script. -->
+<!-- Commands such as Run, Debug, and Test use the built-in properties in project.properties. -->
+<project name="student-management-system" default="default" basedir=".">
+    <description>Builds, tests, and runs the project student-management-system.</description>
+    <import file="nbproject/build-impl.xml" optional="true"/>
+    <target name="default">
+        <echo message="NetBeans standard project build file"/>
+    </target>
+</project>

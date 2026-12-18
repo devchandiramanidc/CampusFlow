@@ -1,0 +1,10 @@
+# MySQL Database Configuration Template
+# Copy this file to db.properties and fill in your credentials.
+db.url=jdbc:mysql://localhost:3306/student_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=
+db.driver=com.mysql.cj.jdbc.Driver
+
+# Optional Gemini AI Configuration (or set GEMINI_API_KEY environment variable)
+gemini.api.key=
+gemini.model=gemini-2.5-flash
